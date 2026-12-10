@@ -14,8 +14,18 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-Add code here
+```
+import numpy as np
+
+x = np.array([10, 20, 30, 40, 50])
+y = np.array([15, 20, 25, 35, 60])
+
+indices = np.where(x >= y)
+
+print("Indices:", indices[0])
+```
 
 ## Output
+<img width="400" height="400" alt="pym5q2" src="https://github.com/user-attachments/assets/a088d145-b083-4ded-a97b-6bff5a80bd82" />
 
 ## Result
